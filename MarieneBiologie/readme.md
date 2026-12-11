@@ -10,7 +10,7 @@ We staan er niet altijd bij stil hoeveel er onder water leeft, terwijl we niet z
 *Deze thema-avond wordt gegeven door Karin de Boer, onderzoeker aan de Rijksuniversiteit Groningen*
 
 ## Praktische informatie
-- Datum: **5 februari 2027**
+- Datum: **5 februari 2027** *(Onder voorbehoud)*
 - Locatie: Linnaeusborg, Nijenborgh 7, 9747 AG Groningen
 - Tijd: 18 tot 20 uur
 - Minimumleeftijd: 8 jaar
